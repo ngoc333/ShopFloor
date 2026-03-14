@@ -25,3 +25,7 @@ dist-ssr
 
 # Local temp artifacts
 .tmp_*.json
+
+# .NET build outputs
+ShopFloorRun/bin/
+ShopFloorRun/obj/
