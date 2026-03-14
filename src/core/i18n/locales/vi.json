@@ -1,0 +1,63 @@
+{
+  "common": {
+    "appName": "ShopFloor",
+    "language": "Ngon ngu",
+    "online": "Truc tuyen",
+    "offline": "Mat ket noi",
+    "dataDelayed": "Du lieu cham",
+    "clearLogs": "Xoa log",
+    "exportLogs": "Xuat log"
+  },
+  "header": {
+    "title": "Bang dieu hanh san xuat"
+  },
+  "logs": {
+    "title": "Log may client",
+    "subtitle": "Chan doan runtime ShopFloor duoc luu tai may.",
+    "entries": "{{count}} ban ghi",
+    "empty": "Chua co log nao duoc ghi."
+  },
+  "digitalTwin": {
+    "title": "Digital Twin",
+    "subtitle": "Tong quan nha may va dieu huong nhanh den dashboard tung line.",
+    "healthy": "On dinh",
+    "attention": "Can luu y",
+    "stable": "Dang chay",
+    "openLine": "Mo {{lineCode}}",
+    "activeFactories": "Nha may hoat dong",
+    "liveYield": "Ty le hien tai",
+    "factoryDetails": "Chi tiet factory",
+    "updatedNow": "Vua cap nhat",
+    "refreshing": "Dang lam moi",
+    "totalLines": "Tong so line",
+    "attentionFactories": "Factory can luu y",
+    "alertStations": "Tram canh bao",
+    "healthyStations": "Tram on dinh",
+    "lineCount": "So line",
+    "phaseSnapshot": "Tong quan pha",
+    "openPrimaryLine": "Mo line chinh",
+    "noStations": "Chua co tram duoc map"
+  },
+  "dsfNos": {
+    "title": "DSF NOS {{lineName}}",
+    "subtitle": "Bang du lieu truc tiep cho line {{lineCode}}.",
+    "output": "San luong",
+    "quality": "Chat luong",
+    "downtime": "Dung may",
+    "rate": "Ti le",
+    "live": "Truc tiep",
+    "alert": "Canh bao",
+    "models": "Model",
+    "viewModels": "Xem model",
+    "miniLine": "Mini line {{line}}",
+    "close": "Dong"
+  },
+  "feedback": {
+    "notFoundTitle": "Khong tim thay man hinh",
+    "notFoundDescription": "Route ShopFloor yeu cau khong ton tai.",
+    "screenFailedTitle": "Khong the hien thi man hinh",
+    "screenFailedDescription": "Khong the render {{title}}.",
+    "screenMissingTitle": "Chua dang ky man hinh",
+    "screenMissingDescription": "Khong co component nao duoc dang ky cho {{screenKey}}."
+  }
+}

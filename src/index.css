@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --font-ui: 'Be Vietnam Pro', sans-serif;
+  --font-kpi: 'IBM Plex Sans', sans-serif;
+  --font-led: 'DSEG7 Classic', 'IBM Plex Sans', monospace;
+
+  --color-brand-primary: #0f005f;
+  --color-brand-accent: #24138a;
+  --color-app-bg: #f4f7fb;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eef2f8;
+  --color-border: #d6ddeb;
+  --color-text-primary: #172033;
+  --color-text-secondary: #5c6780;
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-danger: #dc2626;
+  --color-info: #0284c7;
+
+  font-family: var(--font-ui);
+  color: var(--color-text-primary);
+  background: var(--color-app-bg);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}

@@ -1,0 +1,63 @@
+{
+  "common": {
+    "appName": "ShopFloor",
+    "language": "Language",
+    "online": "Online",
+    "offline": "Offline",
+    "dataDelayed": "Data delayed",
+    "clearLogs": "Clear Logs",
+    "exportLogs": "Export Logs"
+  },
+  "header": {
+    "title": "Operations Dashboard"
+  },
+  "logs": {
+    "title": "Client Logs",
+    "subtitle": "Local diagnostics for ShopFloor runtime.",
+    "entries": "{{count}} entries",
+    "empty": "No logs captured yet."
+  },
+  "digitalTwin": {
+    "title": "Digital Twin",
+    "subtitle": "Factory overview with quick navigation to line dashboards.",
+    "healthy": "Healthy",
+    "attention": "Attention",
+    "stable": "Stable",
+    "openLine": "Open {{lineCode}}",
+    "activeFactories": "Active factories",
+    "liveYield": "Live yield",
+    "factoryDetails": "Factory details",
+    "updatedNow": "Updated now",
+    "refreshing": "Refreshing",
+    "totalLines": "Total lines",
+    "attentionFactories": "Attention factories",
+    "alertStations": "Alert stations",
+    "healthyStations": "Healthy stations",
+    "lineCount": "Line count",
+    "phaseSnapshot": "Phase snapshot",
+    "openPrimaryLine": "Open primary line",
+    "noStations": "No stations matched yet"
+  },
+  "dsfNos": {
+    "title": "DSF NOS {{lineName}}",
+    "subtitle": "Live board for line {{lineCode}}.",
+    "output": "Output",
+    "quality": "Quality",
+    "downtime": "Downtime",
+    "rate": "Rate",
+    "live": "Live",
+    "alert": "Alert",
+    "models": "Models",
+    "viewModels": "View models",
+    "miniLine": "Mini line {{line}}",
+    "close": "Close"
+  },
+  "feedback": {
+    "notFoundTitle": "Screen not found",
+    "notFoundDescription": "The requested ShopFloor route is not available.",
+    "screenFailedTitle": "Screen failed to render",
+    "screenFailedDescription": "Unable to render {{title}}.",
+    "screenMissingTitle": "Screen not registered",
+    "screenMissingDescription": "No component is registered for {{screenKey}}."
+  }
+}

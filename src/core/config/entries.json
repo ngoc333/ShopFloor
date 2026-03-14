@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "path": "/digital-twin-home",
+      "screenKey": "digitalTwin.overview",
+      "routeParams": {},
+      "queryParams": {}
+    },
+    {
+      "path": "/dsf-nos-014",
+      "screenKey": "dsfNos.main4Line",
+      "routeParams": {
+        "lineCode": "014"
+      },
+      "queryParams": {
+        "lineName": "H"
+      }
+    },
+    {
+      "path": "/dsf-nos-021",
+      "screenKey": "dsfNos.main4Line",
+      "routeParams": {
+        "lineCode": "021"
+      },
+      "queryParams": {
+        "lineName": "K"
+      }
+    },
+    {
+      "path": "/dsf-nos-032",
+      "screenKey": "dsfNos.main4Line",
+      "routeParams": {
+        "lineCode": "032"
+      },
+      "queryParams": {
+        "lineName": "M"
+      }
+    }
+  ]
+}

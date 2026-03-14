@@ -1,0 +1,16 @@
+{
+  "screens": [
+    {
+      "screenKey": "digitalTwin.overview",
+      "route": "/digital-twin",
+      "title": "Digital Twin Overview",
+      "isActive": true
+    },
+    {
+      "screenKey": "dsfNos.main4Line",
+      "route": "/dsf-nos/:lineCode",
+      "title": "DSF NOS Main 4 Line",
+      "isActive": true
+    }
+  ]
+}
